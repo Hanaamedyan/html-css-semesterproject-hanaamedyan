@@ -6,6 +6,7 @@
     <title>Community Science Museum | Home</title>
     <meta name="description" content="Discover all of our interactive exhibits and explore science together at the Community Science Museum.">
     <link rel="stylesheet" href="stylesheet/stylesheet.css">
+    <script src="js/menu.js" defer></script>
     <link rel="icon" type="image/png" href="images/favicon-32x32.png">
 </head>
 <body>
@@ -16,7 +17,7 @@
         <div class="container header">
             <a href="index.html" class="logo">Community Science Museum</a>
             <nav>
-                <ul class="nav-list">
+                <ul class="nav-list" id="main-nav">
                     <li><a href="explore-exhibitions-page.html">Explore</a></li>
                     <li><a href="for-kids-page.html">For Kids</a></li>
                     <li><a href="visit-page.html">Visit</a></li>
@@ -25,12 +26,12 @@
                 </ul>
             </nav>
 
-            <a href="mobile-menu/mobile-menu-home.html" class="hamburger" aria-label="Open menu">
+            <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
                 <span></span>
                 <span></span>
                 <span></span>
-            </a>
-
+            </button>
+ 
         </div>
     </header>
 

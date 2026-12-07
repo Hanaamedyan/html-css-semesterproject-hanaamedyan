@@ -6,6 +6,7 @@
     <title>For Kids | Community Science Museum</title>
     <meta name="description" content="Fun, interactive science activities for kids aged 7-15. Explore our hands-on experiments, workshops and fun learning at our museum.">
     <link rel="stylesheet" href="stylesheet/stylesheet.css">
+    <script src="js/menu.js" defer></script>
      <link rel="icon" type="image/png" href="images/favicon-32x32.png">
 </head>
 
@@ -17,7 +18,7 @@
         <div class="container header">
             <a href="index.html" class="logo">Community Science Museum</a>
             <nav>
-                <ul class="nav-list">
+                <ul class="nav-list" id="main-nav">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="explore-exhibitions-page.html">Explore</a></li>
                     <li><a href="for-kids-page.html" class="active">For Kids</a></li>
@@ -27,11 +28,11 @@
                 </ul>
             </nav>
 
-            <a href="mobile-menu/mobile-menu-kids.html" class="hamburger" aria-label="Open menu">
+             <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
                 <span></span>
                 <span></span>
                 <span></span>
-            </a>
+            </button>
 
         </div>
     </header>
