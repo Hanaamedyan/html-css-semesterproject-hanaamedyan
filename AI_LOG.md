@@ -107,3 +107,21 @@
   Purpose: Contact form creation
   Prompt: «How can I get a success message to pop up after the user has filled out the contact form without using any JavaScript?»
   Outcome: How to use the :target trick that allows the success message to appear after submission
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Planning the improvements
+  Prompt: "What should I start with? and which one is most important?" (Pasted the teacher feedback)
+  Outcome: A prioritised list of improvements based on the feedback
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Debugging mobile menu hover effect
+  Prompt: "The mobile menu works, but the hover effect is gone"
+  Outcome: Learned that I had removed the .hamburger:hover rule
+
+- Tool used: Claude
+  Date: 7th of December 2026
+  Purpose: Git help
+  Prompt: Screenshot of the error "src refspec fix/mobile-menu does not match any"
+  Outcome: Found out my branch had been created with the wrong name

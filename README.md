@@ -1,53 +1,68 @@
-# html-css-semesterproject-hanaamedyan
+# Community Science Museum - Semester Project 1
 
-Community Science Museum - Semester Project
+![Community Science Museum home page](images/readme-screenshot.jpg)
 
-This project is my semester assignment for the Front-End Development program at Noroff. The main goal of this project was to design and build a responsive multi-page website for a fictional museum. The website is created by only using HTML and custom CSS, while following DRY principles, and user experience.
+A responsive, multi-page website for a fictional community science museum, built with HTML and CSS for Semester Project 1, and later JS for Portfolio 1 at Noroff. The site aims to spark curiosity in children and families, and make it easy to plan a visit.
 
-## Project Purpose
+## Description
 
-The website I have built is designed to inspire curiosity amongst adults and children. It includes multiple sections - all styled with a cohesive design system using root variables.
+I planned, designed and built the website from scratch, starting with a style guide and high-fidelity prototypes in Figma and a GitHub project board.
 
-## Technologies Used
+- Home, Explore Exhibitions, For Kids, Visit, Get Involved and Contact pages
+- There is a consistent design system built with custom CSS properties
+- Responsive layout
+- Semantic, accessible markup with a skip link and descriptive alt text
 
-- HTML5 - Semantic structure
-- CSS - Custom styling and responsive layout
-- No JavaScrip - Not allowed in this project
-- GitHub - Repository & project planning
+### Improvements (Portfolio 1)
 
-## Features
+- **Mobile menu:** replaced all six separate menu pages (which had no doctype, h1 or meta description) with an accessible menu toggle inside each page
+- **Bug fixes from feedback:** fixed the events grid typo (`1 fr` -> `1fr`), renamed an image file with spaces, removed `<track>` elements without `src` and compressed an image that was over 200KB
 
-- Fully responsive multi-page layout
-- Consistent design system
-- Acessible navigation and semantic markup
-- Interactive pages
+## Built with
 
-## GitHub Project Board
+- HTML5
+- CSS
+- Vanilla JavaScript
+- [Figma](https://www.figma.com/) for the style guide and prototypes
 
-- https://github.com/users/Hanaamedyan/projects/2
+## Getting started
 
-## Figma - Style Guide & Prototypes
+### Installing
 
-- Style Guide:
-  (Prototype link): https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=25-32&t=PZYr9D7ZU1EMG2Dv-1
+1. Clone the repo
 
-- High-fidelity wireframes (Desktop):
-  (Prototype link): https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=526-386&t=PZYr9D7ZU1EMG2Dv-1
+```bash
+git clone https://github.com/Hanaamedyan/html-css-semesterproject-hanaamedyan.git
+```
 
-- High-fidelity wireframes (Mobile):
-  (Prototype link): https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=589-1759&t=PZYr9D7ZU1EMG2Dv-1
+2. No dependencies need to be installed.
 
-## Live website on Github Pages
+### Running
 
-- https://hanaamedyan.github.io/html-css-semesterproject-hanaamedyan/
+Open `index.html` in your browser, or use Live Server extension in VS Code.
 
-## Resources
+**Live site:** https://hanaamedyan.github.io/html-css-semesterproject-hanaamedyan/
 
-- W3C Markup Validation Service
-- Wave Web Accessibility Evaluation Tool
-- Squoosh
+## Design and planning
 
-#### Author
+- [GitHub project board](https://github.com/users/Hanaamedyan/projects/2)
+- [Figma - Style guide](https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=25-32&t=PZYr9D7ZU1EMG2Dv-1)
+- [Figma - Desktop prototype](https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=526-386&t=PZYr9D7ZU1EMG2Dv-1)
+- [Figma - Mobile prototype](https://www.figma.com/proto/gFCLIljaFe6Y6Ih3saC84u/SP1-Style-Guide---Prototype?node-id=589-1759&t=PZYr9D7ZU1EMG2Dv-1)
 
-Hana Amedyan
-Front-End Development Student, Noroff
+## Contributing
+
+This project is for school and not open for contributions, but feedback is welcome. Open an issue if you spot a bug.
+
+## Contact
+
+[My GitHub profile](https://github.com/Hanaamedyan)
+
+[My LinkedIn page](https://www.linkedin.com/in/hana-amedyan-6b9b10234/)
+
+## Acknowledgments
+
+- Noroff course material for SP1
+- Teacher feedback for the SP1 project, used for the Portfolio 1 improvements
+- [W3C Markup Validation](https://validator.w3.org/), [WAVE](https://wave.webaim.org/) and [Squoosh](https://squoosh.app/)
+- AI use is documented in [`AI_LOG.md`](AI_LOG.md)
